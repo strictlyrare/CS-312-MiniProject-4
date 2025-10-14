@@ -1,7 +1,28 @@
-body { background: #f5f7fb; }
-.card { border: none; }
-.card .card-title { font-weight: 700; }
-footer { border-top: 1px solid #e5e7eb; background: #fff; }
+/* Set a light background color for the whole page */
+body { 
+  background: #f5f7fb; 
+}
+
+/* Remove default borders from all cards */
+.card { 
+  border: none; 
+}
+
+/* Make card titles bold/heavier */
+.card .card-title { 
+  font-weight: 700; 
+}
+
+/* Style the footer with a top border and white background */
+footer { 
+  border-top: 1px solid #e5e7eb; 
+  background: #fff; 
+}
+
+/* Responsive tweak: on small screens (max 576px) */
 @media (max-width: 576px) {
-  .navbar .container { padding-inline: 1rem; }
+  /* Reduce left/right padding inside navbar container */
+  .navbar .container { 
+    padding-inline: 1rem; 
+  }
 }
