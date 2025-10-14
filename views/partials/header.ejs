@@ -3,7 +3,10 @@
     <a class="navbar-brand fw-bold" href="/">Mini Blog</a>
     <div class="ms-auto">
       <% if (currentUser) { %>
-        <span class="me-2">Hi, <%= currentUser.name %></span>
+        <span class="me-2">
+        Hi, <%= currentUser.name %> 
+        <small class="text-muted">(@<%= currentUser.user_id %>)</small>
+        </span>
         <a href="/account" class="btn btn-outline-primary btn-sm">Account</a>
         <form method="POST" action="/signout" class="d-inline">
           <button class="btn btn-outline-secondary btn-sm">Sign out</button>

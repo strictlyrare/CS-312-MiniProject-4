@@ -1,5 +1,6 @@
 {
-  "name": "mini-project-3-blogdb",
+  "name": "MiniProject3",
+  "version": "1.0.0",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
@@ -7,12 +8,10 @@
   },
   "dependencies": {
     "bcrypt": "^5.1.1",
-    "connect-pg-simple": "^9.0.0",
     "dotenv": "^16.4.5",
-    "ejs": "^3.1.10",
+    "ejs": "^3.1.9",
     "express": "^4.19.2",
-    "express-session": "^1.18.2",
-    "method-override": "^3.0.0",
-    "pg": "^8.11.3"
+    "express-session": "^1.17.3",
+    "pg": "^8.11.5"
   }
 }
